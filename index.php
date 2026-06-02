@@ -26,7 +26,7 @@ if (isset($_SESSION['user_id'])) {
 <body>
 
 <div class="login-card">
-    <h2 style="text-align: center; margin-top: 0; color: #111827;">Login Kasir</h2>
+    <h2 style="text-align: center; margin-top: 0; color: #111827;">Login Application</h2>
     
     <?php if (isset($_SESSION['error'])): ?>
         <div class="alert">
